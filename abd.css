@@ -1,0 +1,207 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.abdo1 {
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 60px;
+    padding-top: 10px;
+    padding-right: 60px;
+    padding-bottom: 10px;
+    box-sizing: border-box;
+
+}
+
+.abdo1 img {
+    width: 130px;
+}
+
+
+.hero {
+    background-image: url("https://motaheresa.github.io/template.HTML-CSS/landing.jpg");
+    height: 92vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-size: cover;
+
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #10c1b7;
+}
+
+.hero p {
+    font-size: 20px;
+    font-family: cursive;
+}
+
+.section2 {
+    display: flex;
+    gap: 70px;
+    padding-bottom: 70px;
+    padding-top: 70px;
+    background-color: lightgray;
+    text-align: center;
+
+}
+
+.abdo2 {
+    background-color: aquamarine;
+    text-align: center;
+    padding: 50px;
+
+}
+
+.section4 {
+    display: flex;
+    gap: 50px;
+    ;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.section5 {
+    width: 350px;
+
+    gap: 50px;
+
+
+}
+
+img {
+
+    width: 100%;
+}
+
+.section6 {
+    width: 350px;
+    height: 100%;
+
+    gap: 50px;
+
+}
+
+.section7 {
+    width: 350px;
+
+    gap: 50px;
+
+
+}
+
+.section4titel {
+    text-align: center;
+
+}
+
+.section4p {
+    text-align: center;
+
+}
+
+.section41 {
+
+    background-color: white;
+    padding: 100px;
+    align-items: center;
+
+}
+
+
+
+
+.section61 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+
+
+
+
+
+}
+
+.section61 img {
+    width: 250px;
+    border-width: 35px;
+    border-style: solid;
+    border-color: #10c1b7;
+
+}
+
+hr {
+    width: 1000px;
+    margin: 10px;
+    color: #10c1b7;
+
+
+}
+
+.section71 {
+    width: 100%;
+}
+
+.section51 {
+    text-align: center;
+}
+.section81{
+background-color: antiquewhite;
+text-align: center;
+padding: 100px;
+
+
+
+
+
+}
+
+.section91 h1{
+font-size:60px ;
+color: green;
+
+
+
+
+}
+.section10{
+padding-bottom: 10px ;
+padding-top: 30px;
+
+
+}
+.section10p{
+color: aqua;
+font-size: 20px;
+text-shadow:1px 2px 3px cadetblue ;
+padding-top: 10px;
+padding-bottom: 15px;
+}
+
+.section19{
+background-color: blue;
+padding: 50px;
+text-align: center;
+
+}
+
+
+
+
+
+
+
+
